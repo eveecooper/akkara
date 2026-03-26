@@ -1,0 +1,77 @@
+{
+  "1479569520468299891": {
+    "1320191174627168321": [
+      {
+        "date": "2026-03-09",
+        "goal_text": "iig.py",
+        "status": "na",
+        "set_at": "2026-03-09T14:09:24",
+        "completed_at": null,
+        "nudge_method": "ephemeral",
+        "checklist": [
+          {
+            "text": "test1 discord.py",
+            "done": false,
+            "time_minutes": null
+          },
+          {
+            "text": "test2 discord.py",
+            "done": false,
+            "time_minutes": null
+          },
+          {
+            "text": "test final discord.py",
+            "done": false,
+            "time_minutes": null
+          }
+        ]
+      },
+      {
+        "date": "2026-03-10",
+        "goal_text": "ig.py",
+        "status": "na",
+        "set_at": "2026-03-10T01:14:50",
+        "completed_at": null,
+        "nudge_method": "ephemeral",
+        "checklist": [
+          {
+            "text": "1, 2, 3",
+            "done": true,
+            "time_minutes": null
+          },
+          {
+            "text": "declutter",
+            "done": false,
+            "time_minutes": null
+          }
+        ]
+      },
+      {
+        "date": "2026-03-11",
+        "goal_text": "test",
+        "status": "pending",
+        "set_at": "2026-03-11T00:15:31",
+        "completed_at": null,
+        "nudge_method": "ephemeral",
+        "checklist": [
+          {
+            "text": "test1",
+            "done": true,
+            "time_minutes": null
+          },
+          {
+            "text": "test2",
+            "done": true,
+            "time_minutes": 1
+          },
+          {
+            "text": "test3",
+            "done": false,
+            "time_minutes": 5
+          }
+        ],
+        "time_minutes": 20
+      }
+    ]
+  }
+}

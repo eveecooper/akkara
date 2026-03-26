@@ -1,0 +1,31 @@
+{
+  "reaction_roles": {},
+  "auto_vc": {
+    "1479569520468299891": {
+      "lobby_channel_id": 1479781405084090399,
+      "active_channels": []
+    },
+    "ping_preferences": {
+      "1320191174627168321": false
+    }
+  },
+  "dynamic_vc": {
+    "1479569520468299891": {
+      "excluded": [
+        1479781405084090399
+      ]
+    }
+  },
+  "goals_config": {
+    "1479569520468299891": {
+      "post_time": "09:00",
+      "days": "weekdays",
+      "nudge_method": "ephemeral",
+      "timezone": "America/Los_Angeles",
+      "pinned_message_id": 1481921015113060364
+    }
+  },
+  "user_prefs": {
+    "1320191174627168321": "dm"
+  }
+}
